@@ -1,0 +1,13 @@
+.env
+lifeflow.db
+uploads/*
+!uploads/.gitkeep
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+*.log
+.idea/
+.vscode/

@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block body %}<div class="shell"><aside class="sidebar"><a class="brand side-brand" href="/dashboard"><span class="brand-mark">L</span><span>LifeFlow<span class="dot">.</span></span></a><div class="side-label">MAIN MENU</div><nav>{% for href,label,icon in [('/dashboard','Dashboard','layout-dashboard'),('/tasks','Daily tasks','check-square'),('/study','Study planner','book-open'),('/finance','Finance tracker','wallet-cards'),('/goals','Goals & savings','target'),('/locker','Digital locker','folder-lock'),('/notes','Notes','notebook-pen'),('/assistant','AI assistant','sparkles')] %}<a class="{% if request.path==href %}active{% endif %}" href="{{ href }}"><i data-lucide="{{ icon }}"></i>{{ label }}</a>{% endfor %}</nav><div class="side-tip"><span><i data-lucide="sparkles"></i></span><b>Small steps, every day</b><p>Momentum is built one clear action at a time.</p></div><a class="logout" href="/logout"><i data-lucide="log-out"></i>Log out</a></aside><main class="content"><header class="mobile-header"><button class="icon-button" data-menu><i data-lucide="menu"></i></button><a class="brand" href="/dashboard"><span class="brand-mark">L</span><span>LifeFlow<span class="dot">.</span></span></a><a class="logout-top" href="/logout"><i data-lucide="log-out"></i><span>Log out</span></a></header><div class="content-inner">{% block content %}{% endblock %}</div></main></div>{% endblock %} 
+
+
+
+
+
+
